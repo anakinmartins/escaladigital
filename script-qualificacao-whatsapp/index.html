@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Script de Qualificação no WhatsApp | Anakin Martins — ANPH Grow</title>
+<meta name="description" content="Script pronto para copiar, com 3 perguntas para qualificar o lead no WhatsApp antes de gastar tempo com curioso. Para médicos, advogados e estética.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#0b0e13;color:#e5e7eb;line-height:1.6}
+.container{max-width:720px;margin:0 auto;padding:24px 18px 48px}
+.badge{display:inline-block;background:#1e293b;color:#a5f3c0;border:1px solid #334155;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:16px 0 10px;color:#fff}
+.lead{font-size:17px;color:#cbd5e1}
+.small{font-size:14px;color:#94a3b8}
+.card{background:#151a23;border:1px solid #262c38;border-radius:14px;padding:20px;margin:20px 0}
+label{display:block;font-weight:700;margin:14px 0 6px;color:#fff}
+input[type=text],input[type=tel]{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #334155;background:#0f141c;color:#fff;font-size:16px}
+input:focus{outline:2px solid #22c55e;border-color:#22c55e}
+.btn{display:block;width:100%;padding:15px;border:0;border-radius:12px;background:#22c55e;color:#04120a;font-size:17px;font-weight:800;cursor:pointer;margin-top:18px}
+.btn-secondary{background:#1e293b;color:#fff;border:1px solid #334155}
+.wa-btn{display:block;text-align:center;text-decoration:none;padding:17px 18px;border-radius:12px;background:#22c55e;color:#04120a;font-size:18px;font-weight:800;margin:24px 0 8px}
+.hidden{display:none}
+pre{white-space:pre-wrap;background:#0f141c;border:1px solid #334155;border-radius:12px;padding:16px;font-family:inherit;font-size:15px;line-height:1.6;margin:12px 0}
+.step{border-top:1px solid #262c38;padding:14px 0}
+.step:first-child{border-top:0}
+.step h3{margin:0 0 4px;color:#fff}
+.step p{margin:0;color:#cbd5e1}
+footer{margin-top:32px;padding-top:18px;border-top:1px solid #262c38;font-size:13px;color:#94a3b8;text-align:center}
+.note{font-size:13px;color:#94a3b8}
+</style>
+</head>
+<body>
+<div class="container">
+<p><span class="badge">ANPH GROW</span></p>
+<h1>Script de Qualificação no WhatsApp em 3 Perguntas</h1>
+<p class="lead">Para médicos e clínicas de saúde, advogados e estética que já anunciam no Google e na Meta e perdem tempo no WhatsApp com quem nunca vai fechar.</p>
+<p>Use este script assim que o lead chegar. Ele separa, em menos de 2 minutos, quem tem dor, condição e timing de quem só está curioso.</p>
+
+<div class="card" id="gate">
+<h2 style="margin-top:0">Acesse o script</h2>
+<p class="small">Deixe seu nome e WhatsApp com DDD para acessar o Script de Qualificação no WhatsApp.</p>
+<form id="gate-form" action="https://formsubmit.co/ab1anakin@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Novo lead — Script de Qualificação no WhatsApp (ANPH Grow)">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="isca" value="Script de Qualificação no WhatsApp">
+<label for="nome">Nome</label>
+<input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Seu nome completo">
+<label for="whatsapp">WhatsApp com DDD</label>
+<input type="tel" id="whatsapp" name="whatsapp" required autocomplete="tel" placeholder="(11) 99999-9999" inputmode="tel">
+<button class="btn" type="submit">Acessar o material</button>
+<p class="note" id="form-msg"></p>
+</form>
+<p class="note">Seus dados são usados só para liberar o material e para o contato sobre o diagnóstico. Não compartilhamos com terceiros.</p>
+</div>
+
+<div id="material" class="hidden">
+<p id="hello"></p>
+<div class="card">
+<h2 style="margin-top:0">Script pronto para copiar</h2>
+<pre id="script-text">Olá, [nome], tudo bem? Aqui é [seu nome] da [sua clínica / escritório].
+
+Vi que você se interessou pelo nosso trabalho. Para eu te atender do jeito certo, posso te fazer 3 perguntas rápidas?
+
+1) O que você está buscando resolver agora, e para quem é esse serviço?
+2) Você já buscou esse tipo de serviço antes, ou já investiu em algo parecido?
+3) Se fizer sentido para você, quando você gostaria de começar?
+
+Com essas respostas eu já consigo te dizer se conseguimos te ajudar e qual é o próximo passo.</pre>
+<button class="btn btn-secondary" type="button" id="copy-btn">Copiar o script</button>
+<p class="note" id="copy-msg"></p>
+
+<div class="step"><h3>Pergunta 1: dor e perfil</h3><p>Use logo no início. Ela revela se a pessoa tem um problema real e se está no perfil que você atende. Sem dor clara, não avance para oferta.</p></div>
+<div class="step"><h3>Pergunta 2: histórico e condição</h3><p>Use para entender se ela já tentou resolver antes e qual é o nível de consciência. Quem já tentou e se frustrou precisa de uma abordagem diferente de quem está começando agora.</p></div>
+<div class="step"><h3>Pergunta 3: timing</h3><p>Use para separar quem quer resolver agora de quem está só pesquisando. Sem timing, marque um retorno e não gaste a agenda com uma call que não vai acontecer.</p></div>
+<p><strong>Regra de ouro:</strong> se as 3 respostas forem vagas ou evasivas, não force o fechamento. Agradeça, deixe o material e marque um retorno. Lead qualificado responde com clareza.</p>
+</div>
+
+<a class="wa-btn" href="https://wa.me/5511967997026?text=Ol%C3%A1%2C%20eu%20baixei%20o%20Script%20de%20Qualifica%C3%A7%C3%A3o%20no%20WhatsApp%20e%20gostaria%20de%20marcar%20um%20diagn%C3%B3stico%20com%20voc%C3%AA.">Quero marcar um diagnóstico</a>
+<p class="small" style="text-align:center">Na call de diagnóstico, a gente adapta esse script para o seu serviço e conecta a qualificação ao seu CRM.</p>
+</div>
+
+<footer>
+<p><strong>Anakin Martins | ANPH Grow</strong></p>
+<p>Este é um diagnóstico orientativo, não uma promessa de resultados. Resultados dependem de oferta, atendimento, investimento e mercado.</p>
+</footer>
+</div>
+<script>
+(function(){
+var gate=document.getElementById('gate'),mat=document.getElementById('material'),form=document.getElementById('gate-form'),msg=document.getElementById('form-msg');
+function showMaterial(name){gate.classList.add('hidden');mat.classList.remove('hidden');if(name){document.getElementById('hello').textContent='Olá, '+name+'. Seu script está liberado abaixo.';}window.scrollTo({top:mat.offsetTop-10,behavior:'smooth'});}
+try{var saved=JSON.parse(localStorage.getItem('anph_lead_script')||'null');if(saved&&saved.nome){showMaterial(saved.nome);}}catch(e){}
+form.addEventListener('submit',function(e){
+e.preventDefault();
+var nome=document.getElementById('nome').value.trim();
+var wa=document.getElementById('whatsapp').value.trim();
+var digits=wa.replace(/\D/g,'');
+if(nome.length<2){msg.textContent='Informe seu nome.';return;}
+if(digits.length<10){msg.textContent='Informe o WhatsApp com DDD, com pelo menos 10 dígitos.';return;}
+msg.textContent='Enviando...';
+var lead={nome:nome,whatsapp:wa,isca:'Script de Qualificação no WhatsApp',data:new Date().toISOString()};
+try{localStorage.setItem('anph_lead_script',JSON.stringify(lead));localStorage.setItem('anph_lead',JSON.stringify(lead));}catch(e){}
+showMaterial(nome); fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}}).catch(function(){});
+});
+document.getElementById('copy-btn').addEventListener('click',function(){
+var txt=document.getElementById('script-text').innerText;
+var done=function(){document.getElementById('copy-msg').textContent='Script copiado. Cole no WhatsApp e adapte os colchetes.';};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(function(){document.getElementById('copy-msg').textContent='Não foi possível copiar automaticamente. Selecione o texto e copie manualmente.';});}
+else{document.getElementById('copy-msg').textContent='Selecione o texto e copie manualmente.';}
+});
+})();
+</script>
+</body>
+</html>

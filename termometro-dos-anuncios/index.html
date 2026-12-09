@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Termômetro dos Anúncios | Anakin Martins — ANPH Grow</title>
+<meta name="description" content="Diagnóstico interativo em 10 perguntas para médicos, advogados e estética que já anunciam no Google e na Meta e recebem leads desqualificados.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#0b0e13;color:#e5e7eb;line-height:1.6}
+.container{max-width:720px;margin:0 auto;padding:24px 18px 48px}
+.badge{display:inline-block;background:#1e293b;color:#a5f3c0;border:1px solid #334155;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.02em}
+h1{font-size:30px;line-height:1.2;margin:16px 0 10px;color:#fff}
+.lead{font-size:17px;color:#cbd5e1;margin:0 0 8px}
+.small{font-size:14px;color:#94a3b8}
+.card{background:#151a23;border:1px solid #262c38;border-radius:14px;padding:20px;margin:20px 0}
+label{display:block;font-weight:700;margin:14px 0 6px;color:#fff}
+input[type=text],input[type=tel]{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #334155;background:#0f141c;color:#fff;font-size:16px}
+input:focus{outline:2px solid #22c55e;border-color:#22c55e}
+.btn{display:block;width:100%;padding:15px;border:0;border-radius:12px;background:#22c55e;color:#04120a;font-size:17px;font-weight:800;cursor:pointer;margin-top:18px}
+.btn:hover{background:#16a34a}
+.wa-btn{display:block;text-align:center;text-decoration:none;padding:17px 18px;border-radius:12px;background:#22c55e;color:#04120a;font-size:18px;font-weight:800;margin:24px 0 8px}
+.wa-btn:hover{background:#16a34a}
+.hidden{display:none}
+.q{border-top:1px solid #262c38;padding:16px 0}
+.q:first-child{border-top:0}
+.q p{margin:0 0 8px;font-weight:700;color:#fff}
+.q .val{font-weight:800;color:#4ade80}
+input[type=range]{width:100%;accent-color:#22c55e}
+.result{border-radius:12px;padding:18px;margin-top:16px}
+.result.red{background:#3f0d0d;border:1px solid #ef4444}
+.result.yellow{background:#3a2f07;border:1px solid #eab308}
+.result.green{background:#052e16;border:1px solid #22c55e}
+.result h2{margin:0 0 6px;color:#fff}
+.score{font-size:36px;font-weight:900;color:#fff}
+footer{margin-top:32px;padding-top:18px;border-top:1px solid #262c38;font-size:13px;color:#94a3b8;text-align:center}
+.note{font-size:13px;color:#94a3b8}
+</style>
+</head>
+<body>
+<div class="container">
+<p><span class="badge">ANPH GROW</span></p>
+<h1>Termômetro dos Anúncios</h1>
+<p class="lead">Para médicos e clínicas de saúde, advogados e estética que já anunciam no Google e na Meta, investem R$ 1.000 a R$ 2.000 por mês e recebem leads desqualificados.</p>
+<p>Responda as 10 perguntas com uma nota de 0 a 10. A média mostra o quanto o seu marketing pode crescer em resultado.</p>
+
+<div class="card" id="gate">
+<h2 style="margin-top:0">Acesse o material</h2>
+<p class="small">Deixe seu nome e WhatsApp com DDD para acessar o Termômetro dos Anúncios.</p>
+<form id="gate-form" action="https://formsubmit.co/ab1anakin@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Novo lead — Termômetro dos Anúncios (ANPH Grow)">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="isca" value="Termômetro dos Anúncios">
+<label for="nome">Nome</label>
+<input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Seu nome completo">
+<label for="whatsapp">WhatsApp com DDD</label>
+<input type="tel" id="whatsapp" name="whatsapp" required autocomplete="tel" placeholder="(11) 99999-9999" inputmode="tel">
+<button class="btn" type="submit">Acessar o material</button>
+<p class="note" id="form-msg"></p>
+</form>
+<p class="note">Seus dados são usados só para liberar o material e para o contato sobre o diagnóstico. Não compartilhamos com terceiros.</p>
+</div>
+
+<div id="material" class="hidden">
+<p id="hello"></p>
+<div class="card">
+<p><strong>Como funciona:</strong> mova o controle de cada pergunta de 0 a 10. 0 é “não faço / não sei”, 10 é “faço muito bem, com processo e medição”. A média aparece no final.</p>
+
+<div class="q"><p>1. Seus anúncios trazem lead qualificado ou só curioso? <span class="val" id="v1">5</span></p><input type="range" min="0" max="10" value="5" data-q="1" aria-label="Pergunta 1"></div>
+<div class="q"><p>2. Você sabe quanto custa um lead qualificado para você? <span class="val" id="v2">5</span></p><input type="range" min="0" max="10" value="5" data-q="2" aria-label="Pergunta 2"></div>
+<div class="q"><p>3. Você tem CRM ou organiza tudo no WhatsApp? <span class="val" id="v3">5</span></p><input type="range" min="0" max="10" value="5" data-q="3" aria-label="Pergunta 3"></div>
+<div class="q"><p>4. Em quanto tempo você responde um lead novo? <span class="val" id="v4">5</span></p><input type="range" min="0" max="10" value="5" data-q="4" aria-label="Pergunta 4"></div>
+<div class="q"><p>5. Seu Instagram passa autoridade para quem chega do anúncio? <span class="val" id="v5">5</span></p><input type="range" min="0" max="10" value="5" data-q="5" aria-label="Pergunta 5"></div>
+<div class="q"><p>6. Seu Google Meu Negócio aparece no Maps? <span class="val" id="v6">5</span></p><input type="range" min="0" max="10" value="5" data-q="6" aria-label="Pergunta 6"></div>
+<div class="q"><p>7. Seu site ou landing page carrega rápido e converte? <span class="val" id="v7">5</span></p><input type="range" min="0" max="10" value="5" data-q="7" aria-label="Pergunta 7"></div>
+<div class="q"><p>8. Você devolve para a Meta quem fechou e quem era qualificado? <span class="val" id="v8">5</span></p><input type="range" min="0" max="10" value="5" data-q="8" aria-label="Pergunta 8"></div>
+<div class="q"><p>9. Você tem conteúdo orgânico que prepara o lead antes do anúncio? <span class="val" id="v9">5</span></p><input type="range" min="0" max="10" value="5" data-q="9" aria-label="Pergunta 9"></div>
+<div class="q"><p>10. Você tem previsibilidade de quantos leads e vendas vêm por mês? <span class="val" id="v10">5</span></p><input type="range" min="0" max="10" value="5" data-q="10" aria-label="Pergunta 10"></div>
+
+<button class="btn" type="button" id="calc">Calcular meu resultado</button>
+<div id="result" class="result hidden"></div>
+</div>
+
+<a class="wa-btn" href="https://wa.me/5511967997026?text=Ol%C3%A1%2C%20eu%20utilizei%20o%20Term%C3%B4metro%20dos%20An%C3%BAncios%20e%20gostaria%20de%20marcar%20um%20diagn%C3%B3stico%20com%20voc%C3%AA.">Quero marcar um diagnóstico</a>
+<p class="small" style="text-align:center">Na call de diagnóstico, a gente olha onde está vazando lead qualificado e o que priorizar primeiro.</p>
+</div>
+
+<footer>
+<p><strong>Anakin Martins | ANPH Grow</strong></p>
+<p>Este é um diagnóstico orientativo, não uma promessa de resultados. Resultados dependem de oferta, atendimento, investimento e mercado.</p>
+</footer>
+</div>
+<script>
+(function(){
+var gate=document.getElementById('gate'),mat=document.getElementById('material'),form=document.getElementById('gate-form'),msg=document.getElementById('form-msg');
+function showMaterial(name){gate.classList.add('hidden');mat.classList.remove('hidden');if(name){document.getElementById('hello').textContent='Olá, '+name+'. Seu Termômetro está liberado abaixo.';}window.scrollTo({top:mat.offsetTop-10,behavior:'smooth'});}
+try{var saved=JSON.parse(localStorage.getItem('anph_lead_termometro')||'null');if(saved&&saved.nome){showMaterial(saved.nome);}}catch(e){}
+form.addEventListener('submit',function(e){
+e.preventDefault();
+var nome=document.getElementById('nome').value.trim();
+var wa=document.getElementById('whatsapp').value.trim();
+var digits=wa.replace(/\D/g,'');
+if(nome.length<2){msg.textContent='Informe seu nome.';return;}
+if(digits.length<10){msg.textContent='Informe o WhatsApp com DDD, com pelo menos 10 dígitos.';return;}
+msg.textContent='Enviando...';
+var lead={nome:nome,whatsapp:wa,isca:'Termômetro dos Anúncios',data:new Date().toISOString()};
+try{localStorage.setItem('anph_lead_termometro',JSON.stringify(lead));localStorage.setItem('anph_lead',JSON.stringify(lead));}catch(e){}
+showMaterial(nome); fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}}).catch(function(){});
+});
+var sliders=document.querySelectorAll('input[type=range]');
+sliders.forEach(function(s){s.addEventListener('input',function(){document.getElementById('v'+s.dataset.q).textContent=s.value;});});
+document.getElementById('calc').addEventListener('click',function(){
+var sum=0;sliders.forEach(function(s){sum+=Number(s.value);});
+var avg=sum/sliders.length;var avgTxt=avg.toFixed(1).replace('.',',');
+var box=document.getElementById('result');box.classList.remove('hidden');
+if(avg<=3){box.className='result red';box.innerHTML='<p class="score">'+avgTxt+' / 10</p><h2>Faixa vermelha: perdendo dinheiro com lead ruim</h2><p>Seu marketing está trazendo volume sem qualificação. O primeiro passo não é gastar mais, é fechar o vazamento: qualificação antes do WhatsApp, CRM e retorno para a Meta.</p>';}
+else if(avg<=6){box.className='result yellow';box.innerHTML='<p class="score">'+avgTxt+' / 10</p><h2>Faixa amarela: tem base, mas sem inteligência</h2><p>Você já tem anúncio, site e Instagram, mas eles não trabalham juntos. Com orgânico alinhado ao pago e qualificação no CRM, dá para subir a qualidade do lead sem aumentar o investimento na mesma proporção.</p>';}
+else{box.className='result green';box.innerHTML='<p class="score">'+avgTxt+' / 10</p><h2>Faixa verde: pronto para escalar</h2><p>Sua base está madura. O próximo passo é escalar com previsibilidade: manter a qualificação, alimentar a Meta com lead qualificado e medir lead, venda e custo por venda, não só clique.</p>';}
+box.scrollIntoView({behavior:'smooth'});
+});
+})();
+</script>
+</body>
+</html>
