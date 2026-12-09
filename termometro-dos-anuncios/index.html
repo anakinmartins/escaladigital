@@ -32,6 +32,8 @@ input[type=range]{width:100%;accent-color:#22c55e}
 .result.yellow{background:#3a2f07;border:1px solid #eab308}
 .result.green{background:#052e16;border:1px solid #22c55e}
 .result h2{margin:0 0 6px;color:#fff}
+.scale{font-size:13px;color:#94a3b8;margin:8px 0 0;line-height:1.5}
+.scale b{color:#e5e7eb}
 .score{font-size:36px;font-weight:900;color:#fff}
 footer{margin-top:32px;padding-top:18px;border-top:1px solid #262c38;font-size:13px;color:#94a3b8;text-align:center}
 .note{font-size:13px;color:#94a3b8}
@@ -67,16 +69,16 @@ footer{margin-top:32px;padding-top:18px;border-top:1px solid #262c38;font-size:1
 <div class="card">
 <p><strong>Como funciona:</strong> mova o controle de cada pergunta de 0 a 10. 0 é “não faço / não sei”, 10 é “faço muito bem, com processo e medição”. A média aparece no final.</p>
 
-<div class="q"><p>1. Seus anúncios trazem lead qualificado ou só curioso? <span class="val" id="v1">5</span></p><input type="range" min="0" max="10" value="5" data-q="1" aria-label="Pergunta 1"></div>
-<div class="q"><p>2. Você sabe quanto custa um lead qualificado para você? <span class="val" id="v2">5</span></p><input type="range" min="0" max="10" value="5" data-q="2" aria-label="Pergunta 2"></div>
-<div class="q"><p>3. Você tem CRM ou organiza tudo no WhatsApp? <span class="val" id="v3">5</span></p><input type="range" min="0" max="10" value="5" data-q="3" aria-label="Pergunta 3"></div>
-<div class="q"><p>4. Em quanto tempo você responde um lead novo? <span class="val" id="v4">5</span></p><input type="range" min="0" max="10" value="5" data-q="4" aria-label="Pergunta 4"></div>
-<div class="q"><p>5. Seu Instagram passa autoridade para quem chega do anúncio? <span class="val" id="v5">5</span></p><input type="range" min="0" max="10" value="5" data-q="5" aria-label="Pergunta 5"></div>
-<div class="q"><p>6. Seu Google Meu Negócio aparece no Maps? <span class="val" id="v6">5</span></p><input type="range" min="0" max="10" value="5" data-q="6" aria-label="Pergunta 6"></div>
-<div class="q"><p>7. Seu site ou landing page carrega rápido e converte? <span class="val" id="v7">5</span></p><input type="range" min="0" max="10" value="5" data-q="7" aria-label="Pergunta 7"></div>
-<div class="q"><p>8. Você devolve para a Meta quem fechou e quem era qualificado? <span class="val" id="v8">5</span></p><input type="range" min="0" max="10" value="5" data-q="8" aria-label="Pergunta 8"></div>
-<div class="q"><p>9. Você tem conteúdo orgânico que prepara o lead antes do anúncio? <span class="val" id="v9">5</span></p><input type="range" min="0" max="10" value="5" data-q="9" aria-label="Pergunta 9"></div>
-<div class="q"><p>10. Você tem previsibilidade de quantos leads e vendas vêm por mês? <span class="val" id="v10">5</span></p><input type="range" min="0" max="10" value="5" data-q="10" aria-label="Pergunta 10"></div>
+<div class="q"><p>1. Seus anúncios trazem lead qualificado ou só curioso? <span class="val" id="v1">5</span></p><input type="range" min="0" max="10" value="5" data-q="1" aria-label="Pergunta 1"><p class="scale"><b>0</b> — não traz nenhum lead qualificado<br><b>10</b> — traz apenas lead qualificado</p></div>
+<div class="q"><p>2. Você sabe quanto custa um lead qualificado para você? <span class="val" id="v2">5</span></p><input type="range" min="0" max="10" value="5" data-q="2" aria-label="Pergunta 2"><p class="scale"><b>0</b> — não sei os KPIs dos meus anúncios<br><b>10</b> — sei meu CAC, MQL e SQL</p></div>
+<div class="q"><p>3. Você tem CRM ou organiza tudo no WhatsApp? <span class="val" id="v3">5</span></p><input type="range" min="0" max="10" value="5" data-q="3" aria-label="Pergunta 3"><p class="scale"><b>0</b> — não tenho, organizo tudo no WhatsApp<br><b>10</b> — tenho CRM com automação e IA</p></div>
+<div class="q"><p>4. Em quanto tempo você responde um lead novo? <span class="val" id="v4">5</span></p><input type="range" min="0" max="10" value="5" data-q="4" aria-label="Pergunta 4"><p class="scale"><b>0</b> — demoro mais de um dia para responder<br><b>10</b> — respondo em menos de um minuto</p></div>
+<div class="q"><p>5. Seu Instagram passa autoridade para quem chega do anúncio? <span class="val" id="v5">5</span></p><input type="range" min="0" max="10" value="5" data-q="5" aria-label="Pergunta 5"><p class="scale"><b>0</b> — não cuido do meu Instagram<br><b>10</b> — meu Instagram é o meu melhor canal de vendas</p></div>
+<div class="q"><p>6. Seu Google Meu Negócio aparece no Maps? <span class="val" id="v6">5</span></p><input type="range" min="0" max="10" value="5" data-q="6" aria-label="Pergunta 6"><p class="scale"><b>0</b> — não tenho Google Meu Negócio<br><b>10</b> — apareço entre os primeiros no Maps</p></div>
+<div class="q"><p>7. Seu site ou landing page carrega rápido e converte? <span class="val" id="v7">5</span></p><input type="range" min="0" max="10" value="5" data-q="7" aria-label="Pergunta 7"><p class="scale"><b>0</b> — não tenho landing page<br><b>10</b> — landing page rápida e que converte</p></div>
+<div class="q"><p>8. Você devolve para a Meta quem fechou e quem era qualificado? <span class="val" id="v8">5</span></p><input type="range" min="0" max="10" value="5" data-q="8" aria-label="Pergunta 8"><p class="scale"><b>0</b> — meu algoritmo traz leads desqualificados<br><b>10</b> — tenho previsibilidade de leads qualificados chegando sempre</p></div>
+<div class="q"><p>9. Você tem conteúdo orgânico que prepara o lead antes do anúncio? <span class="val" id="v9">5</span></p><input type="range" min="0" max="10" value="5" data-q="9" aria-label="Pergunta 9"><p class="scale"><b>0</b> — não faço postagens<br><b>10</b> — faço postagens diárias com bom engajamento</p></div>
+<div class="q"><p>10. Você tem previsibilidade de quantos leads e vendas vêm por mês? <span class="val" id="v10">5</span></p><input type="range" min="0" max="10" value="5" data-q="10" aria-label="Pergunta 10"><p class="scale"><b>0</b> — não gero faturamento com tráfego pago<br><b>10</b> — estou escalando resultado</p></div>
 
 <button class="btn" type="button" id="calc">Calcular meu resultado</button>
 <div id="result" class="result hidden"></div>
