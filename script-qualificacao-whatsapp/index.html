@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Script de Qualificação no WhatsApp | Anakin Martins — ANPH Grow</title>
-<meta name="description" content="Script pronto para copiar, com 3 perguntas para qualificar o lead no WhatsApp antes de gastar tempo com curioso. Para médicos, advogados e estética.">
+<meta name="description" content="Script de qualificação no WhatsApp em 7 passos (SPIN com fechamento condicional) para médicos, advogados e estética que já anunciam no Google e na Meta e perdem tempo com lead curioso.">
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#0b0e13;color:#e5e7eb;line-height:1.6}
@@ -26,6 +26,9 @@ pre{white-space:pre-wrap;background:#0f141c;border:1px solid #334155;border-radi
 .step:first-child{border-top:0}
 .step h3{margin:0 0 4px;color:#fff}
 .step p{margin:0;color:#cbd5e1}
+.step p + p{margin-top:6px}
+ul{margin:8px 0;padding-left:20px;color:#cbd5e1}
+li{margin:6px 0}
 footer{margin-top:32px;padding-top:18px;border-top:1px solid #262c38;font-size:13px;color:#94a3b8;text-align:center}
 .note{font-size:13px;color:#94a3b8}
 </style>
@@ -33,9 +36,9 @@ footer{margin-top:32px;padding-top:18px;border-top:1px solid #262c38;font-size:1
 <body>
 <div class="container">
 <p><span class="badge">ANPH GROW</span></p>
-<h1>Script de Qualificação no WhatsApp em 3 Perguntas</h1>
+<h1>Script de Qualificação no WhatsApp em 7 Passos</h1>
 <p class="lead">Para médicos e clínicas de saúde, advogados e estética que já anunciam no Google e na Meta e perdem tempo no WhatsApp com quem nunca vai fechar.</p>
-<p>Use este script assim que o lead chegar. Ele separa, em menos de 2 minutos, quem tem dor, condição e timing de quem só está curioso.</p>
+<p>Este é o script de qualificação e marcação de reunião (SPIN com fechamento condicional): ele não faz só 3 perguntas, ele conduz a conversa até o lead confirmar que quer resolver e aceitar a reunião. Use assim que o lead chegar, no WhatsApp, e adapte os colchetes para o seu negócio.</p>
 
 <div class="card" id="gate">
 <h2 style="margin-top:0">Acesse o script</h2>
@@ -59,22 +62,70 @@ footer{margin-top:32px;padding-top:18px;border-top:1px solid #262c38;font-size:1
 <p id="hello"></p>
 <div class="card">
 <h2 style="margin-top:0">Script pronto para copiar</h2>
-<pre id="script-text">Olá, [nome], tudo bem? Aqui é [seu nome] da [sua clínica / escritório].
+<pre id="script-text">Abordagem inicial
+“Oi, [nome], tudo bem? Aqui é [seu nome], da [sua empresa]. Vi que você se interessou pelo nosso trabalho e queria só concluir algumas informações pra gente entender se realmente faz sentido uma reunião estratégica. Pode ser?”
+(Aguarde o aceite)
 
-Vi que você se interessou pelo nosso trabalho. Para eu te atender do jeito certo, posso te fazer 3 perguntas rápidas?
+1. Situação — reforçar a dor principal
+“Pra gente começar, qual é a principal coisa que você quer resolver hoje no seu negócio?”
+(Aguarde a resposta)
 
-1) O que você está buscando resolver agora, e para quem é esse serviço?
-2) Você já buscou esse tipo de serviço antes, ou já investiu em algo parecido?
-3) Se fizer sentido para você, quando você gostaria de começar?
+2. Problema — despertar o porquê
+“Entendi, e por que exatamente isso é tão importante pra você resolver agora?”
+(Aguarde a resposta)
 
-Com essas respostas eu já consigo te dizer se conseguimos te ajudar e qual é o próximo passo.</pre>
+3. Implicação — ampliar o impacto do problema
+“Perfeito, e o que isso impacta hoje no seu negócio não ter [a solução que ele quer]? Quais as consequências disso no dia a dia?”
+Se precisar, puxe exemplos: “Isso afeta o seu faturamento? A equipe comercial fica desmotivada? Você sente que está perdendo oportunidades boas?”
+
+4. Reforço e validação do impacto — espelho com amplificação
+“Certo, então só pra eu entender direitinho: você está me dizendo que, por não ter [a solução], hoje seu negócio está [liste os principais impactos que ele citou — ex: perdendo vendas, com faturamento travado, sem previsibilidade, e isso gera instabilidade no crescimento e no planejamento futuro]. É isso mesmo?”
+(Aguarde a confirmação — geralmente a pessoa complementa com mais coisas)
+
+5. Necessidade — urgência
+“E quão urgente é pra você resolver essa questão e conseguir [a solução desejada], pra conseguir crescer de forma mais previsível e estável?”
+(Aguarde — normalmente a resposta é “pra ontem”)
+
+6. Fechamento condicional — compromisso antes de marcar
+“Então me confirma uma coisa: se eu te apresentar uma solução que resolve [a solução desejada], te ajuda a [benefícios-chave], e que seja compatível com o investimento que você está disposto a fazer, você estaria pronto pra dar andamento nisso rapidamente?”
+(Aguarde a confirmação — geralmente é sim, ou “quero conhecer”)
+
+7. Confirmação da reunião
+“Perfeito! Nesse caso, o próximo passo é agendar uma reunião estratégica com um dos nossos especialistas, pra te mostrar exatamente como funciona e tirar todas as suas dúvidas. Pode ser?”
+(Confirme data, horário e já valide a presença de sócios ou decisores, se for o caso)</pre>
 <button class="btn btn-secondary" type="button" id="copy-btn">Copiar o script</button>
 <p class="note" id="copy-msg"></p>
 
-<div class="step"><h3>Pergunta 1: dor e perfil</h3><p>Use logo no início. Ela revela se a pessoa tem um problema real e se está no perfil que você atende. Sem dor clara, não avance para oferta.</p></div>
-<div class="step"><h3>Pergunta 2: histórico e condição</h3><p>Use para entender se ela já tentou resolver antes e qual é o nível de consciência. Quem já tentou e se frustrou precisa de uma abordagem diferente de quem está começando agora.</p></div>
-<div class="step"><h3>Pergunta 3: timing</h3><p>Use para separar quem quer resolver agora de quem está só pesquisando. Sem timing, marque um retorno e não gaste a agenda com uma call que não vai acontecer.</p></div>
-<p><strong>Regra de ouro:</strong> se as 3 respostas forem vagas ou evasivas, não force o fechamento. Agradeça, deixe o material e marque um retorno. Lead qualificado responde com clareza.</p>
+<div class="step"><h3>Passo 1: Situação — a dor principal</h3><p>Use logo no início. Ela revela se a pessoa tem um problema real e se está no perfil que você atende. Sem dor clara, não avance para oferta.</p></div>
+<div class="step"><h3>Passo 2: Problema — o porquê</h3><p>Use para despertar o motivo de resolver agora. Quem só descreve o problema, mas não sente urgência, ainda não está pronto para comprar.</p></div>
+<div class="step"><h3>Passo 3: Implicação — o impacto no dia a dia</h3><p>Use para ampliar o problema: explore os pontos financeiros, emocionais e operacionais. Pergunte se afeta o faturamento, se a equipe fica desmotivada e se ele sente que está perdendo oportunidades boas. É aqui que o lead percebe o tamanho do prejuízo de não resolver.</p></div>
+<div class="step"><h3>Passo 4: Reforço e validação — o espelho</h3><p>Repita, com as palavras dele, os impactos que ele citou, e confirme: “É isso mesmo?” Quase sempre ele complementa com mais coisas, e a dor fica ainda mais clara — para ele e para você.</p></div>
+<div class="step"><h3>Passo 5: Necessidade — a urgência</h3><p>Use para medir o timing. Se a resposta for “pra ontem”, ele está quente. Se for “um dia, quem sabe”, marque um retorno e não gaste a agenda com uma reunião que não vai acontecer.</p></div>
+<div class="step"><h3>Passo 6: Fechamento condicional — o compromisso</h3><p>Antes de marcar qualquer coisa, faça ele confirmar: se a solução resolver, ajudar nos benefícios-chave e couber no investimento dele, ele dá andamento rápido? Só marque a reunião com esse “sim” na mesa.</p></div>
+<div class="step"><h3>Passo 7: Confirmação da reunião</h3><p>Com o compromisso feito, agende a reunião estratégica, confirme data e horário e valide se sócios ou outros decisores precisam estar presentes. Sem decisor na reunião, o fechamento trava depois.</p></div>
+
+<h3 style="color:#fff;margin:20px 0 4px">Exemplo aplicado (com lead qualificado)</h3>
+<pre>Você: Qual a principal coisa que você quer resolver hoje no seu negócio?
+Lead: Cara, eu preciso muito de leads qualificados.
+Você: Entendi, e por que isso é tão importante pra você agora?
+Lead: Porque hoje o que chega é muito curioso, gente sem perfil, a equipe perde tempo demais filtrando e a gente fecha pouco.
+Você: Perfeito. E além de perder tempo e fechar pouco, o que mais isso impacta no negócio?
+Lead: Meu comercial tá desmotivado, o faturamento não cresce e eu não consigo planejar nada, porque nunca sei o que vai entrar.
+Você: Entendi. Então você está me dizendo que, por não ter leads qualificados, você tem um comercial desmotivado, um faturamento travado e ainda perde totalmente a previsibilidade de crescimento. É isso?
+Lead: Exato.
+Você: E quão urgente é pra você resolver isso?
+Lead: Pra ontem, cara.
+Você: Então, só pra confirmar, se eu te apresentar uma solução que resolve isso, que te entrega leads qualificados, te ajuda a aumentar as vendas e dá previsibilidade pro seu crescimento, e essa solução for compatível com seu investimento, você estaria pronto pra dar andamento nisso rapidamente?
+Lead: Sim, claro!
+Você: Perfeito! Vou agendar aqui com um especialista e já te confirmo no WhatsApp. Pode ser?</pre>
+
+<h3 style="color:#fff;margin:20px 0 4px">Observações para quem vai atender</h3>
+<ul>
+<li>Evite tom de interrogatório. Deixe a conversa fluida, com cara de investigação natural.</li>
+<li>Sempre repita parte do que o lead falou, pra validar e mostrar que você entendeu.</li>
+<li>Não tenha medo de aprofundar: “me conta um pouco mais sobre isso”, “como você sente isso no dia a dia?”, “o que mais te incomoda nisso?”</li>
+</ul>
+<p><strong>Regra de ouro:</strong> se as respostas forem vagas ou evasivas, não force o fechamento. Agradeça, deixe o material e marque um retorno. Lead qualificado responde com clareza — e confirma o compromisso no passo 6 antes de você marcar a reunião.</p>
 </div>
 
 <a class="wa-btn" href="https://wa.me/5511967997026?text=Ol%C3%A1%2C%20eu%20baixei%20o%20Script%20de%20Qualifica%C3%A7%C3%A3o%20no%20WhatsApp%20e%20gostaria%20de%20marcar%20um%20diagn%C3%B3stico%20com%20voc%C3%AA.">Quero marcar um diagnóstico</a>
