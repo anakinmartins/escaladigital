@@ -116,9 +116,26 @@ document.getElementById('calc').addEventListener('click',function(){
 var sum=0;sliders.forEach(function(s){sum+=Number(s.value);});
 var avg=sum/sliders.length;var avgTxt=avg.toFixed(1).replace('.',',');
 var box=document.getElementById('result');box.classList.remove('hidden');
-if(avg<=3){box.className='result red';box.innerHTML='<p class="score">'+avgTxt+' / 10</p><h2>Faixa vermelha: perdendo dinheiro com lead ruim</h2><p>Seu marketing está trazendo volume sem qualificação. O primeiro passo não é gastar mais, é fechar o vazamento: qualificação antes do WhatsApp, CRM e retorno para a Meta.</p>';}
-else if(avg<=6){box.className='result yellow';box.innerHTML='<p class="score">'+avgTxt+' / 10</p><h2>Faixa amarela: tem base, mas sem inteligência</h2><p>Você já tem anúncio, site e Instagram, mas eles não trabalham juntos. Com orgânico alinhado ao pago e qualificação no CRM, dá para subir a qualidade do lead sem aumentar o investimento na mesma proporção.</p>';}
-else{box.className='result green';box.innerHTML='<p class="score">'+avgTxt+' / 10</p><h2>Faixa verde: pronto para escalar</h2><p>Sua base está madura. O próximo passo é escalar com previsibilidade: manter a qualificação, alimentar a Meta com lead qualificado e medir lead, venda e custo por venda, não só clique.</p>';}
+var lowText={
+1:'Seus anúncios não trazem lead qualificado, só curioso.',
+2:'Você não sabe quanto custa um lead qualificado, nem os KPIs dos seus anúncios.',
+3:'Você organiza tudo no WhatsApp, sem CRM.',
+4:'Você demora mais de um dia para responder um lead novo.',
+5:'Você não cuida do seu Instagram.',
+6:'Você não tem Google Meu Negócio.',
+7:'Você não tem landing page.',
+8:'Seu algoritmo traz leads desqualificados: a Meta não sabe quem é qualificado.',
+9:'Você não faz postagens orgânicas.',
+10:'Você não tem previsibilidade de quantos leads e vendas vêm por mês.'
+};
+var lows=[];
+sliders.forEach(function(sl){if(Number(sl.value)<=3){lows.push({n:Number(sl.dataset.q),v:Number(sl.value),t:lowText[Number(sl.dataset.q)]});}});
+if(lows.length===0){var minV=10,minQ=null;sliders.forEach(function(sl){if(Number(sl.value)<minV){minV=Number(sl.value);minQ=Number(sl.dataset.q);}});if(minQ!==null){lows.push({n:minQ,v:minV,t:lowText[minQ]});}}
+var lowHtml='';
+if(lows.length){lowHtml='<h3 style="margin:16px 0 6px;color:#fff">Onde está vazando</h3><ul style="margin:0;padding-left:20px">'+lows.map(function(l){return '<li><strong>'+l.n+'. ('+l.v+'/10)</strong> '+l.t+'</li>';}).join('')+'</ul><p style="margin:10px 0 0">Comece por esses pontos: é neles que o lead qualificado está se perdendo.</p>';}
+if(avg<=3){box.className='result red';box.innerHTML='<p class="score">'+avgTxt+' / 10</p><h2>Faixa vermelha: perdendo dinheiro com lead ruim</h2><p>Seu marketing está trazendo volume sem qualificação. O primeiro passo não é gastar mais, é fechar o vazamento: qualificação antes do WhatsApp, CRM e retorno para a Meta.</p>'+lowHtml;}
+else if(avg<=6){box.className='result yellow';box.innerHTML='<p class="score">'+avgTxt+' / 10</p><h2>Faixa amarela: tem base, mas sem inteligência</h2><p>Você já tem alguma base, mas ela não trabalha junta. Com orgânico alinhado ao pago e qualificação no CRM, dá para subir a qualidade do lead sem aumentar o investimento na mesma proporção.</p>'+lowHtml;}
+else{box.className='result green';box.innerHTML='<p class="score">'+avgTxt+' / 10</p><h2>Faixa verde: pronto para escalar</h2><p>Sua base está madura. O próximo passo é escalar com previsibilidade: manter a qualificação, alimentar a Meta com lead qualificado e medir lead, venda e custo por venda, não só clique.</p>'+lowHtml;}
 box.scrollIntoView({behavior:'smooth'});
 });
 })();
